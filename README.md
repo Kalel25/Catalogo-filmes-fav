@@ -5,7 +5,7 @@
 <p>Mais atualizações serão adicionadas em breve</p>
 <h4>Próximas atualizações</h4>
 <li>Maior responsividade</li>
-<li>Integração de JavaScript</li>
+<del><li>Integração de JavaScript</li></del>
 <li>Formatação do layout</li>
 <br>
 
@@ -15,8 +15,15 @@
 
 ## 🚀 Tecnologias
 <div>
-   <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/960px-HTML5_logo_and_wordmark.svg.png" alt="HTML" height="57.5"></a>
-   <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS"><img src="https://img.icons8.com/?size=100&id=3BTBsJs5myRy&format=png&color=000000" alt="CSS" height="50"></a>
+   <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML" height="45">
+   </a>
+   <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS" height="45">
+   </a>
+   <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JS" height="45">
+   </a>
 </div>
 <br>
 
